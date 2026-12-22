@@ -20,3 +20,14 @@ This repo had no `CLAUDE.md`. Its rules stay where they were written. Read the o
 - `specs/hud-spec.md`: HUD system v1. §2.1 Instagram safe zones, §8.4 FX pass (opt-in only), §9 "Hard rules".
 - `specs/hud-v2-deltas.md`: what HUD v2 changes, and its runbook.
 - `specs/swiss-spec.md`: the Swiss-grid system. §9 "Hard rules".
+
+## Commands
+- `python3 tests/check.py` is the check: code and data files parse, imports and runbook scripts are in their engine folder, named paths exist. Python 3.11+ alone, nothing to install. It renders nothing: each `runbook.sh` has its own verify step.
+- `npm` is not used. `python3 .agent/gate.py run --base origin/main` runs the check only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request: changelog, guard files, board, secrets, gate.
+- To run the engines (not needed for the check): `pip install pillow numpy opencv-python-headless matplotlib`, and `ffmpeg`.
+- `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent`, `add "<title>" --size S --done-when "<line>"`, `claim <id>`, `done <id>`, then `view`.
+
+## Rules
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there.
+- Each change gets a `docs/CHANGELOG.md` entry in the same commit.
+- The Karate claude.ai Project clones this repo and runs `setup.sh`: keep `setup.sh`, `engine/`, `fonts/`, `specs/` and `assets/` at their paths.
