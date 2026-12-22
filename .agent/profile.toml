@@ -4,16 +4,21 @@ skills = []                      # no doc of this repo names a skill
 modules = []                     # no doc of this repo lists one
 
 [commands]
-check = ""                       # empty: no source; this repo has no tests (each runbook.sh has its own render verify step)
-gate = ""                        # no gate tool in this repo
-full = ""                        # no full run exists
+check = "python3 tests/check.py"   # tests/check.py: parse, imports, paths; no render (each runbook.sh has its own verify step)
+gate = "python3 .agent/gate.py run --base origin/main"
+full = ""                        # no full run: [on_purpose]
 
 [paths]
 spec = "specs/"                  # README.md: the specs are the source of truth for why
-backlog = ""                     # empty: this repo has no backlog file
-changelog = ""                   # empty: no changelog file; README.md "Updating": bump the spec's version line
+backlog = "backlog/"
+changelog = "docs/CHANGELOG.md"
 next = "docs/NEXT.md"
 
 [budget]
 full_minutes = 0                 # empty: no source; there is no full run
 code_lines = 0                   # empty: no source; 0 = no budget
+
+# What drift/ of the toolkit may not call a difference.
+[on_purpose]
+release = "no version file and no android/: a site without versions"
+nightly = "tests/check.py takes under 1 s and is every check: the gate runs all of it"

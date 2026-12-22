@@ -1,0 +1,24 @@
+# Gate config. Format: toolkit gate/README.md. First version by toolkit `template/adopt.py`, from the tracked files.
+# One step: commands.check of the profile. A docs-only change runs nothing; a change of each other file runs all of it.
+[gate]
+# No page is built from Markdown here: each .md file is documentation.
+docs = ["**/*.md", "docs/**", "portfolio/**", "backlog/**", "marketing/**", ".agent/**", ".agents/**", ".claude/**", "scripts/guard/**", ".copier-answers.yml", ".gitignore"]
+# design/ is here, not in docs: a change of design/tokens.json must run the checks.
+# assets/ and fonts/ ship to the engine, so a change of one runs the check.
+force = ["package.json", "package-lock.json", ".github/**", "design/**", "*.toml", "engine/**", "*.sh", "tests/**", "assets/**", "fonts/**"]
+source = []
+shared = []
+
+[unit]
+full = "python3 tests/check.py"
+slow = []
+
+[smoke]
+parts = []
+
+[seed]
+small = {}
+
+[quarantine]
+parts = []
+tests = []
