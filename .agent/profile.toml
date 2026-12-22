@@ -1,0 +1,19 @@
+# Repo profile for shomen-engine. Format: apcanario/personal-assistant-vault system/pipeline/profile.md. Restructure step D4, 2026-12-22.
+type = "code"                    # README.md: rendering engine, design specs and fonts
+skills = []                      # no doc of this repo names a skill
+modules = []                     # no doc of this repo lists one
+
+[commands]
+check = ""                       # empty: no source; this repo has no tests (each runbook.sh has its own render verify step)
+gate = ""                        # no gate tool in this repo
+full = ""                        # no full run exists
+
+[paths]
+spec = "specs/"                  # README.md: the specs are the source of truth for why
+backlog = ""                     # empty: this repo has no backlog file
+changelog = ""                   # empty: no changelog file; README.md "Updating": bump the spec's version line
+next = "docs/NEXT.md"
+
+[budget]
+full_minutes = 0                 # empty: no source; there is no full run
+code_lines = 0                   # empty: no source; 0 = no budget
