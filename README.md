@@ -33,3 +33,10 @@ Then follow `engine/<v>-hud/runbook.sh`. Read only the spec the request needs (`
 ## Updating
 
 When a build changes the engine (new layout, new helper, new athlete CFG), commit the changed `.py` and bump the spec's version line. Keep the specs as the source of truth for *why*; keep the code as the source of truth for *how*.
+
+## Documentation
+
+- [`docs/ENGINE.md`](docs/ENGINE.md): how a request becomes a finished post, step by step; how to add an athlete, a layout or a format.
+- [`design/DESIGN-SYSTEM.md`](design/DESIGN-SYSTEM.md): colours, type, grid, elements, layouts, motion, and where the specs and the code disagree.
+- [`design/tokens.json`](design/tokens.json): the same values as data. The engines do not read it yet.
+- [`design/examples/`](design/examples/): one small picture of each layout, with a plain figure in place of a photo.
