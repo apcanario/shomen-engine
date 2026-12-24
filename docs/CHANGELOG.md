@@ -2,6 +2,15 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-24 · the engine and the design system are documented (restructure row CL-shomen)
+
+- New `docs/ENGINE.md`, `design/DESIGN-SYSTEM.md`, `design/tokens.json` (Design Tokens 2025.10) and `design/examples/` (12 small pictures, a plain figure in place of a photo). Dated facts in `portfolio/notes.md`. Links in the README.
+- Why: three specs and two engines had no page that explains the whole.
+- Found, not repaired: 22 places where a spec or the README and the code disagree. The list is in `design/DESIGN-SYSTEM.md`.
+- Ruling: the token file holds only values that the code uses, so the Swiss grid is not in it. Cost if wrong: add one group.
+- Ruling: the documents give file and line, not links with a commit. Cost if wrong: the numbers go out of date when the code changes.
+- No engine, spec, font, asset or `setup.sh` changed.
+
 ## 2026-12-23 · the shared pipeline kept in line: toolkit v0.27.0, v0.28.0 and v0.28.1
 
 - Guard of `apcanario/toolkit` v0.27.0, v0.28.0 and v0.28.1, by `guard/update-all.sh`: only the files that the toolkit owns. v0.28.0 lets the check `gate` run on several machines; v0.28.1 gives each download a time limit and a second server.
