@@ -2,6 +2,12 @@
 
 Newest first. One entry for each session or change: what was done and why.
 
+## 2026-12-30 · the Minto Pyramid Principle (row MP-1)
+
+MP-1 · 2026-12-30 · 13:42 to 13:42 UTC · 1 min
+
+`AGENTS.md` has one rule more: all text for Pedro follows the Minto Pyramid Principle.
+
 ## 2026-12-24 · the engine and the design system are documented (restructure row CL-shomen)
 
 - New `docs/ENGINE.md`, `design/DESIGN-SYSTEM.md`, `design/tokens.json` (Design Tokens 2025.10) and `design/examples/` (12 small pictures, a plain figure in place of a photo). Dated facts in `portfolio/notes.md`. Links in the README.
